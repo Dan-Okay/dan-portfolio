@@ -1,0 +1,154 @@
+# Mamdouh "Dan" Aly: Senior Shopify Developer, Cairo, Egypt
+
+> Mamdouh "Dan" Aly is a senior Shopify developer and front-end engineer based in Cairo, Egypt, with 9+ years in front-end development and 8 years on Shopify. Dan builds performance-first Shopify storefronts, upsell and cross-sell systems and conversion-focused UX for fashion and lifestyle brands, and has worked on stores for 13+ global brands across Egypt, the US, the UK and Spain.
+
+Source: https://dan-okay.github.io/dan-portfolio/shopify-developer-egypt.html
+
+## Services
+
+### Custom Shopify theme development
+
+Online Store 2.0 themes built in Liquid: sections, blocks, JSON templates, metafields and metaobjects, set up so your team can edit the store without a developer.
+
+### Shopify front-end development
+
+Clean, accessible HTML, CSS and JavaScript for storefronts: mega menus, filters, cart drawers, size guides and landing pages, built mobile-first.
+
+### Performance and Core Web Vitals
+
+Speed audits and fixes for LCP, CLS and INP: JavaScript and asset optimization, lazy loading and removing render-blocking code.
+
+### Upsells, cross-sells and cart
+
+Complete-the-look modules, cart upsells, bundles and popups that raise order value without slowing the store down.
+
+### Shopify Plus
+
+Checkout Extensibility, Shopify Functions (discounts, cart transforms, delivery and payment rules), Markets for multiple countries and currencies, and Flow.
+
+### Headless and custom apps
+
+Hydrogen and React storefronts, custom apps, theme app extensions and the GraphQL Admin and Storefront APIs.
+
+### Integrations
+
+Payments (Stripe, PayPal, Paymob, Fawry, ValU), shipping (DHL, Aramex, Bosta), ERPs (Odoo, NetSuite) and marketing tools (Klaviyo, GA4, Meta CAPI).
+
+### Arabic/English stores for Egypt and the Gulf
+
+Right-to-left Arabic storefronts, EGP pricing, cash on delivery, and local payment gateways and couriers.
+
+## Featured case: a high-performance upsell and cross-sell system
+
+- Role: Shopify Front-End Developer. Surface: cart, popups, UX. Constraint: zero performance cost.
+- Scope: upsell system development, cart-page upsell features, custom popup systems, UX-focused enhancements.
+- Built: upsell sections wired into cart logic, dynamic offers from cart contents, high-performance popups with no load hit, performance-safe DOM manipulation.
+- Tech: Shopify Liquid customization, JavaScript-driven upsell logic, optimized lazy asset loading, zero render-blocking behavior.
+
+## How projects run
+
+- Git and GitHub on every project, from day one.
+- Everything is built on a staging theme before it touches the live store.
+- A rollback plan for every release, and a short written update at each milestone.
+- AI-assisted development, with every line reviewed before it ships.
+
+## Stack
+
+- Shopify: Expert
+- Liquid: Expert
+- JavaScript ES6+: Advanced
+- HTML5 / CSS3: Expert
+- Shopify APIs: Advanced
+- Core Web Vitals: Advanced
+- Cart and checkout: Advanced
+- React: Proficient
+- Headless / Hydrogen: Proficient
+- A/B testing and CRO: Practical
+
+## Case study: Alo Yoga
+
+Source: https://dan-okay.github.io/dan-portfolio/alo-yoga-case-study.html
+
+I built the cross-sell layer on Alo Yoga’s Egypt Shopify storefront. Every product page sells the full outfit: a Shop the Look carousel, a shoppable Style Inspiration section and You May Also Like recommendations, on desktop and mobile.
+
+- Client: Alo Yoga
+- Market: Egypt (EGP storefront)
+- Platform: Shopify
+- Stack: Liquid · JavaScript
+
+What was built:
+
+- Shop the Look carousel on the product page, showing the full outfit (leggings, sneakers, cap) with EGP prices and a quick-add bag button on every item.
+- Style Inspiration (“Shop our best looks, styled by you”): customer and creator photos with shoppable hotspots on the products they wear, credited by Instagram handle.
+- You May Also Like recommendations under the inspiration section.
+- Mobile versions of every module, with horizontally scrolling carousels.
+
+## Case study: Volcom
+
+Source: https://dan-okay.github.io/dan-portfolio/volcom-case-study.html
+
+I built Volcom’s full collection and product page experience on Shopify, including Klarna messaging and a Get the Fit module that completes the outfit right on the product page.
+
+- Client: Volcom
+- Scope: Collection + product pages
+- Platform: Shopify
+- Focus: UX · Cross-sell
+
+What was built:
+
+- Collection pages for the workwear line with sub-collection tabs (Volcom Workwear, Volcom Denim, Frickin, Featured Artists), filter and sort controls, and a grid-density toggle.
+- Product cards with colour count, price and star rating.
+- Get the Fit: matching products (denim, footwear) shown on the product page, each with its own colour and size selection and clear unavailable-size states.
+- Klarna payment messaging on the product page.
+- Mobile collection and product layouts with the same filter, sort and grid controls.
+
+## Case study: Oshoplin
+
+Source: https://dan-okay.github.io/dan-portfolio/oshoplin-case-study.html
+
+Oshoplin sells international fashion brands in Egypt. I built its CK-inspired multi-brand Shopify storefront, designed around browsing many brands at once: quick filters, clear sale pricing and a clean product grid on desktop and mobile.
+
+- Client: Oshoplin
+- Market: Egypt (EGP)
+- Platform: Shopify
+- Focus: Filters · Grid
+
+What was built:
+
+- New Arrivals collection with quick filter chips (Sale, Rating, New, Brand, Gender, Main Category, Category, All Filters), an item count and sorting.
+- Product cards with sale and New badges, original and discounted EGP prices, and colour swatches.
+- Tiered discount messaging on every card: extra 10% off 2+ items, or 20% off 4+ items.
+- Mobile layout with a Filter and Featured sort bar and a floating Contact us button.
+
+## FAQ
+
+### Are you available for freelance Shopify projects?
+
+Yes. I work remotely from Cairo with brands in any time zone, on new builds, improvements to existing stores and ongoing support. Email mamdohali720@gmail.com or message me on WhatsApp at +20 102 212 7566.
+
+### Do you work with brands outside Egypt?
+
+Yes. I’ve built ecommerce experiences for brands across Egypt, the US, the UK and Spain.
+
+### Can you build an Arabic Shopify store?
+
+Yes. I build Arabic/English stores with proper right-to-left layouts, and I connect Egyptian payment gateways, cash on delivery and local couriers.
+
+### Do you work on Shopify Plus?
+
+Yes: Checkout Extensibility, Shopify Functions, Markets and Flow.
+
+### Can you make my Shopify store faster?
+
+Yes. I audit Core Web Vitals, remove render-blocking code, optimize images, JavaScript and Liquid, then re-test on real devices.
+
+### What does a project with you look like?
+
+We agree the scope, I build on a staging theme with Git, you review at each milestone, and nothing goes live without a rollback plan.
+
+## Contact
+
+- Email: mamdohali720@gmail.com
+- WhatsApp: +20 102 212 7566
+- LinkedIn: https://www.linkedin.com/in/mamdouh-aly/
+- GitHub: https://github.com/Dan-Okay
