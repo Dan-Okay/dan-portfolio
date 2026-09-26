@@ -102,7 +102,47 @@ footer a:hover{color:var(--ink)}
 [dir="rtl"] .cbtn svg{transform:scaleX(-1)}
 [dir="rtl"] .latin{direction:ltr;unicode-bidi:isolate}
 
+
+/* Packages */
+.pkgs{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.pkg{border:1px solid var(--line);border-radius:15px;padding:1.9rem 1.8rem;display:flex;flex-direction:column;background:var(--bg)}
+.pkg:first-child{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.pkg .ix{font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pkg h3{margin-top:.7rem;font-size:1.3rem}
+.pkg .price{font-weight:700;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.03em;margin-top:.6rem;line-height:1.1}
+.pkg .sub{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:.45rem}
+.pkg p{font-size:.93rem;margin:1rem 0 .6rem}
+.pkg .dots li{font-size:.88rem;padding:.4rem 0}
+.pkg-cta{margin-top:auto;padding-top:1.3rem;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase}
+.pkg-cta:hover{text-decoration:underline}
+
+/* Comparison table */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:15px}
+.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}
+.tbl th{text-align:start;font-size:.58rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.tbl td{padding:1rem 1.2rem;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2);line-height:1.55}
+.tbl tr:last-child td{border-bottom:none}
+.tbl td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+
+/* Cost calculator */
+.calc{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;border:1px solid var(--line);border-radius:15px;padding:1.6rem;background:var(--bg2)}
+.calc label{display:flex;flex-direction:column;gap:.45rem;font-size:.6rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.calc input,.calc select{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:10px;padding:.7rem .8rem;width:100%}
+.calc input:focus,.calc select:focus{outline:2px solid var(--ink);outline-offset:1px}
+.calc-out{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:.6rem}
+.calc-out div{background:var(--bg);padding:1rem;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.calc-out b{display:block;margin-top:.4rem;font-size:1.15rem;letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+.calc-out .t{background:var(--ink);color:var(--bg)}
+.calc-out .t b{color:var(--bg)}
+.calc-out small{font-weight:400;font-size:.75rem;opacity:.75}
+[dir="rtl"] .calc label,[dir="rtl"] .calc-out div,[dir="rtl"] .pkg .ix,[dir="rtl"] .pkg .sub,[dir="rtl"] .tbl th,[dir="rtl"] .pkg-cta{letter-spacing:0}
+
 @media(max-width:860px){
+  .pkgs{grid-template-columns:1fr}
+  .calc{grid-template-columns:1fr 1fr}
+  .calc-out{grid-template-columns:1fr 1fr}
+  .calc-out .t{grid-column:1/-1}
+  .tbl td:first-child{white-space:normal}
   .top{padding:1.7rem 1.6rem 1rem}
   main{padding:1.6rem 1.6rem 1rem}
   .grid,.cards,.shots,.panel,.panel.two,.stack,.faq div{grid-template-columns:1fr}

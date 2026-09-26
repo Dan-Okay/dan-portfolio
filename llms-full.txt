@@ -1,6 +1,6 @@
 # Mamdouh "Dan" Aly: Senior Shopify Developer, Cairo, Egypt
 
-> Mamdouh "Dan" Aly is a senior Shopify developer and front-end engineer based in Cairo, Egypt, with 9+ years in front-end development and 8 years on Shopify. Dan builds performance-first Shopify storefronts, upsell and cross-sell systems and conversion-focused UX for fashion and lifestyle brands, and has worked on stores for 13+ global brands across Egypt, the US, the UK and Spain.
+> Mamdouh "Dan" Aly is a senior Shopify developer and front-end engineer based in Cairo, Egypt, with 9+ years in front-end development and 8 years on Shopify. Dan has worked on more than 264 Shopify websites, mostly for fashion and lifestyle brands, building performance-first storefronts, upsell and cross-sell systems and conversion-focused UX for clients in Egypt, the Gulf, Europe and the US. Recent builds include Women'secret stores for Jordan, Egypt and Kuwait, AYA-S (aya-s.com), Volcom, KOI Footwear, The Mason's and Oshoplin.
 
 Source: https://dan-okay.github.io/dan-portfolio/shopify-developer-egypt.html
 
@@ -120,6 +120,82 @@ What was built:
 - Tiered discount messaging on every card: extra 10% off 2+ items, or 20% off 4+ items.
 - Mobile layout with a Filter and Featured sort bar and a floating Contact us button.
 
+## Packages and pricing
+
+Source: https://dan-okay.github.io/dan-portfolio/shopify-packages.html
+
+### Shopify Store Launch: $1,080–$1,320
+
+90–110 hours · about 14 days. For brands launching a new Shopify store or rebuilding an old one.
+
+- Store setup and Online Store 2.0 theme customization
+- Homepage, collection, product, cart and content pages
+- Navigation, filters and search
+- Payments, shipping and taxes, including Egyptian gateways and cash on delivery
+- Apps chosen, installed and configured
+- English, Arabic (right-to-left) or both
+- Mobile-first build and a speed pass
+- SEO basics: titles, redirects and structured data
+- Staging, QA and launch with a rollback plan
+
+### Custom Website: up to $1,800
+
+up to 150 hours · about 3 weeks. For a fully custom build: a custom Shopify theme from your Figma, or a custom website.
+
+- Built from your Figma, section by section
+- Custom sections and blocks your team can edit
+- Custom features such as upsells, bundles and size guides
+- Integrations with your payment, shipping, ERP and marketing tools
+- Performance, accessibility and technical SEO
+- Handover and a walkthrough of how to run the store
+
+### Fixes, Features & Speed: $12 / hour
+
+estimate agreed before starting. For stores that already exist and need work done right.
+
+- Bug fixes and theme changes
+- New sections, landing pages and features
+- Core Web Vitals and speed work
+- Integrations and app changes
+- Shopify Plus: Checkout Extensibility and Functions
+
+### Monthly Care: from $120 / month
+
+10 hours a month ($240 for 20 hours). For brands that want a Shopify developer on call every month.
+
+- Updates, small features and content changes
+- App and theme updates
+- Speed and error checks
+- Priority replies
+
+## Guide: starting a Shopify store in Egypt (2026)
+
+Source: https://dan-okay.github.io/dan-portfolio/shopify-egypt-guide.html
+
+### Can I use Shopify in Egypt?
+
+Yes. You can run a Shopify store from Egypt, sell in EGP, and take payments through local gateways and cash on delivery. Shopify Payments itself isn’t available in Egypt, so card payments go through a gateway such as Paymob or Kashier.
+
+### How much does a Shopify store cost per month in Egypt?
+
+The Basic plan is $39/month, or $29/month billed yearly, plus any paid apps and your domain. On online card payments you pay the gateway’s fee (Paymob publishes 2.75% + EGP 3) and Shopify’s third-party fee of 2% on Basic. Cash on delivery orders pay neither.
+
+### Does Shopify charge a fee on cash on delivery orders?
+
+No. Shopify doesn’t charge its third-party transaction fee on manual payment methods, which include cash on delivery.
+
+### Which payment gateway should I use for Shopify in Egypt?
+
+Use one card gateway with a proper Shopify integration, such as Paymob or Kashier. Add Fawry if many of your customers pay cash at outlets, and keep cash on delivery on.
+
+### Can my Shopify store be in Arabic?
+
+Yes. Shopify supports Arabic storefronts with right-to-left layouts. You can run Arabic only, or Arabic and English together.
+
+### How long does it take to build a Shopify store?
+
+The stores I build usually take 90–110 hours, about 14 days. A fully custom build takes up to 150 hours.
+
 ## FAQ
 
 ### Are you available for freelance Shopify projects?
@@ -128,7 +204,7 @@ Yes. I work remotely from Cairo with brands in any time zone, on new builds, imp
 
 ### Do you work with brands outside Egypt?
 
-Yes. I’ve built ecommerce experiences for brands across Egypt, the US, the UK and Spain.
+Yes. I’ve worked on more than 264 Shopify websites for brands in Egypt, the Gulf, Europe and the US, including Women'secret stores for Jordan, Egypt and Kuwait.
 
 ### Can you build an Arabic Shopify store?
 
