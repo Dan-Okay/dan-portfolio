@@ -483,6 +483,49 @@ footer{padding:3rem 0 2.5rem}
   *{animation:none!important;transition-duration:.01ms!important}
   .js .rv{opacity:1;transform:none}
 }
+
+/* ===== open layout (17 Dec v2): no boxes, figure on the page ===== */
+.portrait{max-width:470px}
+.portrait-card{aspect-ratio:4/5;border:0;border-radius:0;box-shadow:none;background:var(--bg);isolation:isolate;
+  -webkit-mask:linear-gradient(to bottom,transparent 0,#000 6%,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-composite:source-in;
+  mask:linear-gradient(to bottom,transparent 0,#000 6%,#000 78%,transparent 100%) intersect,linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%)}
+.portrait-card video{mix-blend-mode:multiply}
+html[data-theme="dark"] .portrait-card{background:radial-gradient(ellipse 62% 66% at 50% 54%,#E6E4DE 0%,#C9C7C1 40%,#3a3a36 76%,var(--bg) 100%)}
+.hero::before{display:none}
+@media(max-width:900px){.portrait{max-width:300px;margin-bottom:-1.5rem}}
+
+.work{gap:clamp(3.5rem,8vw,6.5rem)}
+.case,.case:nth-child(even){background:none;border:0;border-radius:0;overflow:visible;gap:clamp(1.6rem,4vw,4rem);align-items:center}
+.case:hover{transform:none;box-shadow:none}
+.case-media{min-height:0;background:none;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(14,14,12,.35)}
+.case-media img{position:static;height:auto;object-fit:contain}
+.case-body{padding:0}
+@media(max-width:860px){.case-media{aspect-ratio:auto;border-radius:14px}}
+
+.svc{gap:clamp(2.2rem,4vw,3.5rem) clamp(2rem,5vw,4.5rem)}
+.svc-card{padding:1.8rem 0 0;border:0;border-top:1px solid var(--line2);border-radius:0;background:none;overflow:visible}
+.svc-card:hover{transform:none;box-shadow:none}
+.svc-card li{background:none;border:1px solid var(--line2)}
+
+.feature,html[data-theme="dark"] .feature{background:none;border:0;border-radius:0;padding:0;color:var(--ink);overflow:visible}
+.feature::after{display:none}
+.feature .eyebrow{color:var(--muted)}
+.feature .eyebrow .dot{background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.feature .h2{color:var(--ink)}
+.feature .lead{color:var(--ink2)}
+.f-grid{background:none;border-radius:0;overflow:visible;gap:clamp(1.5rem,4vw,3.5rem)}
+.f-col,html[data-theme="dark"] .f-col{background:none;padding:1.4rem 0 0;border-top:1px solid var(--line2)}
+.f-col h4{color:var(--accent)}
+.f-col li{color:var(--ink2);border-bottom:1px solid var(--line)}
+.f-out span{color:var(--muted)}
+
+.price{gap:clamp(2rem,4vw,3.5rem)}
+.p-card{padding:1.6rem 0 0;border:0;border-top:1px solid var(--line2);border-radius:0;background:none}
+.p-card:hover{transform:none;box-shadow:none}
+.p-card.hot{border-top:2px solid var(--ink);box-shadow:none}
+
+.about-img{border:0;border-radius:0;background:none;-webkit-mask:linear-gradient(to bottom,#000 80%,transparent);mask:linear-gradient(to bottom,#000 80%,transparent)}
+.contact{background:none;border:0;border-radius:0;overflow:visible}
 </style>
 </head>
 <body>
@@ -542,8 +585,6 @@ footer{padding:3rem 0 2.5rem}
             <source src="video/dan.mp4" type="video/mp4">
           </video>
         </div>
-        <div class="chip chip-a"><span class="ok"></span><span><b>264+</b>Shopify websites</span></div>
-        <div class="chip chip-b"><span><b>EN · عربي</b>Stores in both</span></div>
       </div>
     </div>
     <div class="stats">
