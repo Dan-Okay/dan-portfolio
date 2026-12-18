@@ -550,6 +550,20 @@ footer{padding:3rem 0 2.5rem}
 .work-more{margin-top:clamp(2.5rem,5vw,3.5rem);color:var(--muted);font-size:.95rem}
 @media(max-width:900px){.proj-head{grid-template-columns:2.4rem 1fr}.proj-head p,.proj-links{grid-column:2}.proj-links{flex-direction:row;flex-wrap:wrap;gap:.5rem 1.2rem}.strip-btn{display:none}.shot{--h:clamp(220px,62vw,320px)}}
 @media(hover:none){.strip-btn{display:none}}
+
+/* ===== strip scroll bar (18 Dec b) ===== */
+.strip{padding-bottom:1.1rem}
+.strip-wrap:not(.at-end) .strip{-webkit-mask:linear-gradient(to right,#000 86%,transparent);mask:linear-gradient(to right,#000 86%,transparent)}
+.strip-bar{display:flex;align-items:center;gap:.8rem;padding:0 var(--pad);margin-top:.1rem}
+.strip-track{flex:1;height:2px;border-radius:2px;background:var(--line2);position:relative;overflow:hidden}
+.strip-track i{position:absolute;top:0;bottom:0;left:var(--tl,0%);width:var(--tw,30%);border-radius:2px;background:var(--ink);transition:left .12s linear}
+.strip-cnt{font-size:.8rem;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.strip-btn,.strip-btn.prev,.strip-btn.next{position:static;transform:none;width:36px;height:36px;display:grid;background:none;border:1px solid var(--line2);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--ink);transition:background-color .25s,color .25s,opacity .25s}
+.strip-btn:hover{transform:none;background:var(--ink);color:var(--bg)}
+.strip-btn:disabled{opacity:.3;pointer-events:none}
+.strip-btn svg{width:15px;height:15px}
+@media(max-width:900px){.shot{--h:48vw}.strip-btn{display:grid}}
+@media(hover:none){.strip-btn{display:grid}}
 </style>
 </head>
 <body>
@@ -643,31 +657,39 @@ footer{padding:3rem 0 2.5rem}
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">01</span>
-          <div class="proj-t"><h3>FIG</h3><span>Egypt · Multi-brand fashion</span></div>
-          <p>One store for Women'secret, Forever 21, Carpisa, Hunkemöller and more. English and Arabic, live stock and prices from the ERP, and Egyptian payments and couriers.</p>
-          <div class="proj-links"><a class="link" href="https://figeg.com" target="_blank" rel="noopener">figeg.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+          <div class="proj-t"><h3>AYA-S</h3><span>Fashion · Full store</span></div>
+          <p>A complete store, from design to launch.</p>
+          <div class="proj-links"><a class="link" href="https://aya-s.com" target="_blank" rel="noopener">aya-s.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="FIG screenshots">
-            <button class="shot" data-project="fig" data-i="0" aria-label="Open FIG picture 1"><img src="images/sites/fig-home.webp" alt="FIG desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="fig" data-i="1" aria-label="Open FIG picture 2"><img src="images/sites/fig-collection.webp" alt="FIG desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="fig" data-i="2" aria-label="Open FIG picture 3"><img src="images/sites/fig-product.webp" alt="FIG desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="fig" data-i="3" aria-label="Open FIG picture 4"><img src="images/sites/fig-m-home.webp" alt="FIG mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="fig" data-i="4" aria-label="Open FIG picture 5"><img src="images/sites/fig-m-product.webp" alt="FIG mobile screenshot 5" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="AYA-S screenshots, scroll sideways">
+            <button class="shot" data-project="ayas" data-i="0" aria-label="Open AYA-S picture 1"><img src="images/sites/ayas-home.webp" alt="AYA-S desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="ayas" data-i="1" aria-label="Open AYA-S picture 2"><img src="images/sites/ayas-collection.webp" alt="AYA-S desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="ayas" data-i="2" aria-label="Open AYA-S picture 3"><img src="images/sites/ayas-m-home.webp" alt="AYA-S mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="ayas" data-i="3" aria-label="Open AYA-S picture 4"><img src="images/sites/ayas-m-product.webp" alt="AYA-S mobile screenshot 4" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">4 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">02</span>
-          <div class="proj-t"><h3>Labesny</h3><span>Kuwait · Multi-brand fashion</span></div>
-          <p>A multi-brand store for Kuwait with Women'secret, La Vie en Rose, Etam and more. English and Arabic, ERP stock and prices, pay-later and courier shipping.</p>
-          <div class="proj-links"><a class="link" href="https://labesny.com" target="_blank" rel="noopener">labesny.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+          <div class="proj-t"><h3>KOI Footwear</h3><span>UK · Footwear</span></div>
+          <p>Storefront build for a UK footwear brand.</p>
+          <div class="proj-links"><a class="link" href="https://www.koifootwear.com" target="_blank" rel="noopener">koifootwear.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="Labesny screenshots">
-            <button class="shot" data-project="labesny" data-i="0" aria-label="Open Labesny picture 1"><img src="images/sites/labesny-home.webp" alt="Labesny desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="labesny" data-i="1" aria-label="Open Labesny picture 2"><img src="images/sites/labesny-collection.webp" alt="Labesny desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="labesny" data-i="2" aria-label="Open Labesny picture 3"><img src="images/sites/labesny-product.webp" alt="Labesny desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="labesny" data-i="3" aria-label="Open Labesny picture 4"><img src="images/sites/labesny-m-home.webp" alt="Labesny mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="labesny" data-i="4" aria-label="Open Labesny picture 5"><img src="images/sites/labesny-m-product.webp" alt="Labesny mobile screenshot 5" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="KOI Footwear screenshots, scroll sideways">
+            <button class="shot" data-project="koi" data-i="0" aria-label="Open KOI Footwear picture 1"><img src="images/sites/koi-home.webp" alt="KOI Footwear desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="koi" data-i="1" aria-label="Open KOI Footwear picture 2"><img src="images/sites/koi-collection.webp" alt="KOI Footwear desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="koi" data-i="2" aria-label="Open KOI Footwear picture 3"><img src="images/sites/koi-product.webp" alt="KOI Footwear desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="koi" data-i="3" aria-label="Open KOI Footwear picture 4"><img src="images/sites/koi-m-home.webp" alt="KOI Footwear mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="koi" data-i="4" aria-label="Open KOI Footwear picture 5"><img src="images/sites/koi-m-product.webp" alt="KOI Footwear mobile screenshot 5" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">5 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
@@ -678,11 +700,15 @@ footer{padding:3rem 0 2.5rem}
           <div class="proj-links"><a class="link" href="https://womensecret.com.kw" target="_blank" rel="noopener">Kuwait <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="link" href="https://womensecret.jo" target="_blank" rel="noopener">Jordan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="link" href="https://womensecret.eg" target="_blank" rel="noopener">Egypt <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="Women'secret screenshots">
-            <button class="shot" data-project="ws" data-i="0" aria-label="Open Women'secret picture 1"><img src="images/sites/ws-kw-home.webp" alt="Women'secret desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="1" aria-label="Open Women'secret picture 2"><img src="images/sites/ws-kw-collection.webp" alt="Women'secret desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="2" aria-label="Open Women'secret picture 3"><img src="images/sites/ws-eg-m-product.webp" alt="Women'secret mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="3" aria-label="Open Women'secret picture 4"><img src="images/sites/ws-jo-home.webp" alt="Women'secret desktop screenshot 4" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="4" aria-label="Open Women'secret picture 5"><img src="images/sites/ws-jo-collection.webp" alt="Women'secret desktop screenshot 5" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="5" aria-label="Open Women'secret picture 6"><img src="images/sites/ws-kw-m-home.webp" alt="Women'secret mobile screenshot 6" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="6" aria-label="Open Women'secret picture 7"><img src="images/sites/ws-eg-home.webp" alt="Women'secret desktop screenshot 7" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="7" aria-label="Open Women'secret picture 8"><img src="images/sites/ws-eg-collection.webp" alt="Women'secret desktop screenshot 8" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="8" aria-label="Open Women'secret picture 9"><img src="images/sites/ws-kw-m-product.webp" alt="Women'secret mobile screenshot 9" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="9" aria-label="Open Women'secret picture 10"><img src="images/sites/ws-jo-m-home.webp" alt="Women'secret mobile screenshot 10" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="Women'secret screenshots, scroll sideways">
+            <button class="shot" data-project="ws" data-i="0" aria-label="Open Women'secret picture 1"><img src="images/sites/ws-kw-home.webp" alt="Women'secret desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="1" aria-label="Open Women'secret picture 2"><img src="images/sites/ws-kw-collection.webp" alt="Women'secret desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="2" aria-label="Open Women'secret picture 3"><img src="images/sites/ws-eg-m-product.webp" alt="Women'secret mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="3" aria-label="Open Women'secret picture 4"><img src="images/sites/ws-eg-home.webp" alt="Women'secret desktop screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="4" aria-label="Open Women'secret picture 5"><img src="images/sites/ws-kw-m-home.webp" alt="Women'secret mobile screenshot 5" loading="lazy" decoding="async"></button><button class="shot" data-project="ws" data-i="5" aria-label="Open Women'secret picture 6"><img src="images/sites/ws-eg-collection.webp" alt="Women'secret desktop screenshot 6" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="6" aria-label="Open Women'secret picture 7"><img src="images/sites/ws-kw-m-product.webp" alt="Women'secret mobile screenshot 7" loading="lazy" decoding="async"></button><button class="shot m" data-project="ws" data-i="7" aria-label="Open Women'secret picture 8"><img src="images/sites/ws-eg-m-home.webp" alt="Women'secret mobile screenshot 8" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">8 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
@@ -693,86 +719,110 @@ footer{padding:3rem 0 2.5rem}
           <div class="proj-links"><a class="link" href="https://forever21eg.com" target="_blank" rel="noopener">forever21eg.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="Forever 21 Egypt screenshots">
+          <div class="strip" tabindex="0" aria-label="Forever 21 Egypt screenshots, scroll sideways">
             <button class="shot" data-project="f21" data-i="0" aria-label="Open Forever 21 Egypt picture 1"><img src="images/sites/f21-home.webp" alt="Forever 21 Egypt desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="f21" data-i="1" aria-label="Open Forever 21 Egypt picture 2"><img src="images/sites/f21-collection.webp" alt="Forever 21 Egypt desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="f21" data-i="2" aria-label="Open Forever 21 Egypt picture 3"><img src="images/sites/f21-product.webp" alt="Forever 21 Egypt desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="f21" data-i="3" aria-label="Open Forever 21 Egypt picture 4"><img src="images/sites/f21-m-home.webp" alt="Forever 21 Egypt mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="f21" data-i="4" aria-label="Open Forever 21 Egypt picture 5"><img src="images/sites/f21-m-product.webp" alt="Forever 21 Egypt mobile screenshot 5" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">5 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">05</span>
-          <div class="proj-t"><h3>Alo Yoga</h3><span>Egypt · Cross-sell engine</span></div>
-          <p>Product pages that suggest the rest of the outfit, so shoppers add more to the bag without slowing the page down.</p>
-          <div class="proj-links"><a class="link" href="alo-yoga-case-study.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <div class="proj-t"><h3>FIG</h3><span>Egypt · Multi-brand fashion</span></div>
+          <p>One store for Women'secret, Forever 21, Carpisa, Hunkemöller and more. English and Arabic, live stock and prices from the ERP, and Egyptian payments and couriers.</p>
+          <div class="proj-links"><a class="link" href="https://figeg.com" target="_blank" rel="noopener">figeg.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="Alo Yoga screenshots">
-            <button class="shot" data-project="alo" data-i="0" aria-label="Open Alo Yoga picture 1"><img src="images/work-alo-pdp.webp" alt="Alo Yoga desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="1" aria-label="Open Alo Yoga picture 2"><img src="images/work-alo-style.webp" alt="Alo Yoga desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="alo" data-i="2" aria-label="Open Alo Yoga picture 3"><img src="images/work-alo-mobile.webp" alt="Alo Yoga mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="3" aria-label="Open Alo Yoga picture 4"><img src="images/work-alo-complete.webp" alt="Alo Yoga desktop screenshot 4" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="4" aria-label="Open Alo Yoga picture 5"><img src="images/Screenshot 2026-06-04 at 4.14.38 AM.webp" alt="Alo Yoga desktop screenshot 5" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="5" aria-label="Open Alo Yoga picture 6"><img src="images/Screenshot 2026-06-04 at 4.15.04 AM.webp" alt="Alo Yoga desktop screenshot 6" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="6" aria-label="Open Alo Yoga picture 7"><img src="images/Screenshot 2026-06-04 at 4.15.58 AM.webp" alt="Alo Yoga desktop screenshot 7" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="FIG screenshots, scroll sideways">
+            <button class="shot" data-project="fig" data-i="0" aria-label="Open FIG picture 1"><img src="images/sites/fig-home.webp" alt="FIG desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="fig" data-i="1" aria-label="Open FIG picture 2"><img src="images/sites/fig-collection.webp" alt="FIG desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="fig" data-i="2" aria-label="Open FIG picture 3"><img src="images/sites/fig-product.webp" alt="FIG desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="fig" data-i="3" aria-label="Open FIG picture 4"><img src="images/sites/fig-m-home.webp" alt="FIG mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="fig" data-i="4" aria-label="Open FIG picture 5"><img src="images/sites/fig-m-product.webp" alt="FIG mobile screenshot 5" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">5 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">06</span>
-          <div class="proj-t"><h3>Volcom</h3><span>Collection and product pages</span></div>
-          <p>Collection and product pages with pay-later messaging and a fit guide, made for fast browsing on mobile.</p>
-          <div class="proj-links"><a class="link" href="https://www.volcom.com" target="_blank" rel="noopener">volcom.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="link" href="volcom-case-study.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <div class="proj-t"><h3>Labesny</h3><span>Kuwait · Multi-brand fashion</span></div>
+          <p>A multi-brand store for Kuwait with Women'secret, La Vie en Rose, Etam and more. English and Arabic, ERP stock and prices, pay-later and courier shipping.</p>
+          <div class="proj-links"><a class="link" href="https://labesny.com" target="_blank" rel="noopener">labesny.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="Volcom screenshots">
-            <button class="shot" data-project="volcom" data-i="0" aria-label="Open Volcom picture 1"><img src="images/sites/volcom-home.webp" alt="Volcom desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="volcom" data-i="1" aria-label="Open Volcom picture 2"><img src="images/sites/volcom-collection.webp" alt="Volcom desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="volcom" data-i="2" aria-label="Open Volcom picture 3"><img src="images/sites/volcom-m-home.webp" alt="Volcom mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot" data-project="volcom" data-i="3" aria-label="Open Volcom picture 4"><img src="images/work-volcom-pdp.webp" alt="Volcom desktop screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="volcom" data-i="4" aria-label="Open Volcom picture 5"><img src="images/work-volcom-pdp-mobile.webp" alt="Volcom mobile screenshot 5" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="Labesny screenshots, scroll sideways">
+            <button class="shot" data-project="labesny" data-i="0" aria-label="Open Labesny picture 1"><img src="images/sites/labesny-home.webp" alt="Labesny desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="labesny" data-i="1" aria-label="Open Labesny picture 2"><img src="images/sites/labesny-collection.webp" alt="Labesny desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="labesny" data-i="2" aria-label="Open Labesny picture 3"><img src="images/sites/labesny-product.webp" alt="Labesny desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="labesny" data-i="3" aria-label="Open Labesny picture 4"><img src="images/sites/labesny-m-home.webp" alt="Labesny mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="labesny" data-i="4" aria-label="Open Labesny picture 5"><img src="images/sites/labesny-m-product.webp" alt="Labesny mobile screenshot 5" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">5 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">07</span>
-          <div class="proj-t"><h3>Oshoplin</h3><span>Egypt · Multi-brand fashion</span></div>
-          <p>One store for many brands, with clean filters and a product grid that stays easy to shop as the range grows.</p>
-          <div class="proj-links"><a class="link" href="https://oshoplin.com" target="_blank" rel="noopener">oshoplin.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="link" href="oshoplin-case-study.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <div class="proj-t"><h3>Alo Yoga</h3><span>Egypt · Cross-sell engine</span></div>
+          <p>Product pages that suggest the rest of the outfit, so shoppers add more to the bag without slowing the page down.</p>
+          <div class="proj-links"><a class="link" href="alo-yoga-case-study.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="Oshoplin screenshots">
-            <button class="shot" data-project="oshoplin" data-i="0" aria-label="Open Oshoplin picture 1"><img src="images/sites/oshoplin-home.webp" alt="Oshoplin desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="oshoplin" data-i="1" aria-label="Open Oshoplin picture 2"><img src="images/sites/oshoplin-collection.webp" alt="Oshoplin desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="oshoplin" data-i="2" aria-label="Open Oshoplin picture 3"><img src="images/sites/oshoplin-m-home.webp" alt="Oshoplin mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="oshoplin" data-i="3" aria-label="Open Oshoplin picture 4"><img src="images/sites/oshoplin-m-product.webp" alt="Oshoplin mobile screenshot 4" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="Alo Yoga screenshots, scroll sideways">
+            <button class="shot" data-project="alo" data-i="0" aria-label="Open Alo Yoga picture 1"><img src="images/work-alo-pdp.webp" alt="Alo Yoga desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="1" aria-label="Open Alo Yoga picture 2"><img src="images/work-alo-style.webp" alt="Alo Yoga desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="alo" data-i="2" aria-label="Open Alo Yoga picture 3"><img src="images/work-alo-mobile.webp" alt="Alo Yoga mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="3" aria-label="Open Alo Yoga picture 4"><img src="images/work-alo-complete.webp" alt="Alo Yoga desktop screenshot 4" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="4" aria-label="Open Alo Yoga picture 5"><img src="images/Screenshot 2026-06-04 at 4.14.38 AM.webp" alt="Alo Yoga desktop screenshot 5" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="5" aria-label="Open Alo Yoga picture 6"><img src="images/Screenshot 2026-06-04 at 4.15.04 AM.webp" alt="Alo Yoga desktop screenshot 6" loading="lazy" decoding="async"></button><button class="shot" data-project="alo" data-i="6" aria-label="Open Alo Yoga picture 7"><img src="images/Screenshot 2026-06-04 at 4.15.58 AM.webp" alt="Alo Yoga desktop screenshot 7" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">7 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">08</span>
-          <div class="proj-t"><h3>AYA-S</h3><span>Fashion · Full store</span></div>
-          <p>A complete store, from design to launch.</p>
-          <div class="proj-links"><a class="link" href="https://aya-s.com" target="_blank" rel="noopener">aya-s.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+          <div class="proj-t"><h3>Volcom</h3><span>Collection and product pages</span></div>
+          <p>Collection and product pages with pay-later messaging and a fit guide, made for fast browsing on mobile.</p>
+          <div class="proj-links"><a class="link" href="https://www.volcom.com" target="_blank" rel="noopener">volcom.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="link" href="volcom-case-study.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="AYA-S screenshots">
-            <button class="shot" data-project="ayas" data-i="0" aria-label="Open AYA-S picture 1"><img src="images/sites/ayas-home.webp" alt="AYA-S desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="ayas" data-i="1" aria-label="Open AYA-S picture 2"><img src="images/sites/ayas-collection.webp" alt="AYA-S desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="ayas" data-i="2" aria-label="Open AYA-S picture 3"><img src="images/sites/ayas-m-home.webp" alt="AYA-S mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="ayas" data-i="3" aria-label="Open AYA-S picture 4"><img src="images/sites/ayas-m-product.webp" alt="AYA-S mobile screenshot 4" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="Volcom screenshots, scroll sideways">
+            <button class="shot" data-project="volcom" data-i="0" aria-label="Open Volcom picture 1"><img src="images/sites/volcom-home.webp" alt="Volcom desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="volcom" data-i="1" aria-label="Open Volcom picture 2"><img src="images/sites/volcom-collection.webp" alt="Volcom desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="volcom" data-i="2" aria-label="Open Volcom picture 3"><img src="images/sites/volcom-m-home.webp" alt="Volcom mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot" data-project="volcom" data-i="3" aria-label="Open Volcom picture 4"><img src="images/work-volcom-pdp.webp" alt="Volcom desktop screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="volcom" data-i="4" aria-label="Open Volcom picture 5"><img src="images/work-volcom-pdp-mobile.webp" alt="Volcom mobile screenshot 5" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">5 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
       <article class="proj rv">
         <div class="proj-head">
           <span class="proj-n">09</span>
-          <div class="proj-t"><h3>KOI Footwear</h3><span>UK · Footwear</span></div>
-          <p>Storefront build for a UK footwear brand.</p>
-          <div class="proj-links"><a class="link" href="https://www.koifootwear.com" target="_blank" rel="noopener">koifootwear.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+          <div class="proj-t"><h3>Oshoplin</h3><span>Egypt · Multi-brand fashion</span></div>
+          <p>One store for many brands, with clean filters and a product grid that stays easy to shop as the range grows.</p>
+          <div class="proj-links"><a class="link" href="https://oshoplin.com" target="_blank" rel="noopener">oshoplin.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="link" href="oshoplin-case-study.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         </div>
         <div class="strip-wrap">
-          <div class="strip" tabindex="0" aria-label="KOI Footwear screenshots">
-            <button class="shot" data-project="koi" data-i="0" aria-label="Open KOI Footwear picture 1"><img src="images/sites/koi-home.webp" alt="KOI Footwear desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="koi" data-i="1" aria-label="Open KOI Footwear picture 2"><img src="images/sites/koi-collection.webp" alt="KOI Footwear desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot" data-project="koi" data-i="2" aria-label="Open KOI Footwear picture 3"><img src="images/sites/koi-product.webp" alt="KOI Footwear desktop screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="koi" data-i="3" aria-label="Open KOI Footwear picture 4"><img src="images/sites/koi-m-home.webp" alt="KOI Footwear mobile screenshot 4" loading="lazy" decoding="async"></button><button class="shot m" data-project="koi" data-i="4" aria-label="Open KOI Footwear picture 5"><img src="images/sites/koi-m-product.webp" alt="KOI Footwear mobile screenshot 5" loading="lazy" decoding="async"></button>
+          <div class="strip" tabindex="0" aria-label="Oshoplin screenshots, scroll sideways">
+            <button class="shot" data-project="oshoplin" data-i="0" aria-label="Open Oshoplin picture 1"><img src="images/sites/oshoplin-home.webp" alt="Oshoplin desktop screenshot 1" loading="lazy" decoding="async"></button><button class="shot" data-project="oshoplin" data-i="1" aria-label="Open Oshoplin picture 2"><img src="images/sites/oshoplin-collection.webp" alt="Oshoplin desktop screenshot 2" loading="lazy" decoding="async"></button><button class="shot m" data-project="oshoplin" data-i="2" aria-label="Open Oshoplin picture 3"><img src="images/sites/oshoplin-m-home.webp" alt="Oshoplin mobile screenshot 3" loading="lazy" decoding="async"></button><button class="shot m" data-project="oshoplin" data-i="3" aria-label="Open Oshoplin picture 4"><img src="images/sites/oshoplin-m-product.webp" alt="Oshoplin mobile screenshot 4" loading="lazy" decoding="async"></button>
           </div>
-          <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="strip-bar">
+            <span class="strip-track" aria-hidden="true"><i></i></span>
+            <span class="strip-cnt">4 pictures</span>
+            <button class="strip-btn prev" aria-label="Previous pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="strip-btn next" aria-label="More pictures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </article>
     </div>
@@ -991,7 +1041,7 @@ window.addEventListener('load',()=>{
 $('#yr').textContent=new Date().getFullYear();
 
 /* gallery */
-const projects={"fig": {"title": "FIG", "type": "Egypt · Multi-brand fashion", "images": ["images/sites/fig-home.webp", "images/sites/fig-collection.webp", "images/sites/fig-product.webp", "images/sites/fig-m-home.webp", "images/sites/fig-m-product.webp"]}, "labesny": {"title": "Labesny", "type": "Kuwait · Multi-brand fashion", "images": ["images/sites/labesny-home.webp", "images/sites/labesny-collection.webp", "images/sites/labesny-product.webp", "images/sites/labesny-m-home.webp", "images/sites/labesny-m-product.webp"]}, "ws": {"title": "Women'secret", "type": "Kuwait · Jordan · Egypt", "images": ["images/sites/ws-kw-home.webp", "images/sites/ws-kw-collection.webp", "images/sites/ws-eg-m-product.webp", "images/sites/ws-jo-home.webp", "images/sites/ws-jo-collection.webp", "images/sites/ws-kw-m-home.webp", "images/sites/ws-eg-home.webp", "images/sites/ws-eg-collection.webp", "images/sites/ws-kw-m-product.webp", "images/sites/ws-jo-m-home.webp"]}, "f21": {"title": "Forever 21 Egypt", "type": "Egypt · Brand store", "images": ["images/sites/f21-home.webp", "images/sites/f21-collection.webp", "images/sites/f21-product.webp", "images/sites/f21-m-home.webp", "images/sites/f21-m-product.webp"]}, "alo": {"title": "Alo Yoga", "type": "Egypt · Cross-sell engine", "images": ["images/work-alo-pdp.webp", "images/work-alo-style.webp", "images/work-alo-mobile.webp", "images/work-alo-complete.webp", "images/Screenshot 2026-06-04 at 4.14.38 AM.webp", "images/Screenshot 2026-06-04 at 4.15.04 AM.webp", "images/Screenshot 2026-06-04 at 4.15.58 AM.webp"]}, "volcom": {"title": "Volcom", "type": "Collection and product pages", "images": ["images/sites/volcom-home.webp", "images/sites/volcom-collection.webp", "images/sites/volcom-m-home.webp", "images/work-volcom-pdp.webp", "images/work-volcom-pdp-mobile.webp"]}, "oshoplin": {"title": "Oshoplin", "type": "Egypt · Multi-brand fashion", "images": ["images/sites/oshoplin-home.webp", "images/sites/oshoplin-collection.webp", "images/sites/oshoplin-m-home.webp", "images/sites/oshoplin-m-product.webp"]}, "ayas": {"title": "AYA-S", "type": "Fashion · Full store", "images": ["images/sites/ayas-home.webp", "images/sites/ayas-collection.webp", "images/sites/ayas-m-home.webp", "images/sites/ayas-m-product.webp"]}, "koi": {"title": "KOI Footwear", "type": "UK · Footwear", "images": ["images/sites/koi-home.webp", "images/sites/koi-collection.webp", "images/sites/koi-product.webp", "images/sites/koi-m-home.webp", "images/sites/koi-m-product.webp"]}};
+const projects={"ayas": {"title": "AYA-S", "type": "Fashion · Full store", "images": ["images/sites/ayas-home.webp", "images/sites/ayas-collection.webp", "images/sites/ayas-m-home.webp", "images/sites/ayas-m-product.webp"]}, "koi": {"title": "KOI Footwear", "type": "UK · Footwear", "images": ["images/sites/koi-home.webp", "images/sites/koi-collection.webp", "images/sites/koi-product.webp", "images/sites/koi-m-home.webp", "images/sites/koi-m-product.webp"]}, "ws": {"title": "Women'secret", "type": "Kuwait · Jordan · Egypt", "images": ["images/sites/ws-kw-home.webp", "images/sites/ws-kw-collection.webp", "images/sites/ws-eg-m-product.webp", "images/sites/ws-eg-home.webp", "images/sites/ws-kw-m-home.webp", "images/sites/ws-eg-collection.webp", "images/sites/ws-kw-m-product.webp", "images/sites/ws-eg-m-home.webp"]}, "f21": {"title": "Forever 21 Egypt", "type": "Egypt · Brand store", "images": ["images/sites/f21-home.webp", "images/sites/f21-collection.webp", "images/sites/f21-product.webp", "images/sites/f21-m-home.webp", "images/sites/f21-m-product.webp"]}, "fig": {"title": "FIG", "type": "Egypt · Multi-brand fashion", "images": ["images/sites/fig-home.webp", "images/sites/fig-collection.webp", "images/sites/fig-product.webp", "images/sites/fig-m-home.webp", "images/sites/fig-m-product.webp"]}, "labesny": {"title": "Labesny", "type": "Kuwait · Multi-brand fashion", "images": ["images/sites/labesny-home.webp", "images/sites/labesny-collection.webp", "images/sites/labesny-product.webp", "images/sites/labesny-m-home.webp", "images/sites/labesny-m-product.webp"]}, "alo": {"title": "Alo Yoga", "type": "Egypt · Cross-sell engine", "images": ["images/work-alo-pdp.webp", "images/work-alo-style.webp", "images/work-alo-mobile.webp", "images/work-alo-complete.webp", "images/Screenshot 2026-06-04 at 4.14.38 AM.webp", "images/Screenshot 2026-06-04 at 4.15.04 AM.webp", "images/Screenshot 2026-06-04 at 4.15.58 AM.webp"]}, "volcom": {"title": "Volcom", "type": "Collection and product pages", "images": ["images/sites/volcom-home.webp", "images/sites/volcom-collection.webp", "images/sites/volcom-m-home.webp", "images/work-volcom-pdp.webp", "images/work-volcom-pdp-mobile.webp"]}, "oshoplin": {"title": "Oshoplin", "type": "Egypt · Multi-brand fashion", "images": ["images/sites/oshoplin-home.webp", "images/sites/oshoplin-collection.webp", "images/sites/oshoplin-m-home.webp", "images/sites/oshoplin-m-product.webp"]}};
 const lb=$('#lb'),lbImg=$('#lbImg'),lbThumbs=$('#lbThumbs');let imgs=[],idx=0,lastFocus=null;
 function show(i,anim){idx=(i+imgs.length)%imgs.length;const src=imgs[idx];
   if(anim){lbImg.classList.add('fade');setTimeout(()=>{lbImg.onload=()=>lbImg.classList.remove('fade');lbImg.src=src;if(lbImg.complete)lbImg.classList.remove('fade');},160);}else lbImg.src=src;
@@ -1010,7 +1060,11 @@ let tx=0;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:
 document.querySelectorAll('[data-project]').forEach(b=>b.addEventListener('click',()=>{if(b.closest('.strip')?.dataset.drag==='1')return;openLB(b.dataset.project,+(b.dataset.i||0));}));
 document.querySelectorAll('.strip-wrap').forEach(w=>{const st=w.querySelector('.strip'),pv=w.querySelector('.prev'),nx=w.querySelector('.next');
   const step=()=>Math.max(st.clientWidth*.8,280);
-  const upd=()=>{pv.disabled=st.scrollLeft<8;nx.disabled=st.scrollLeft+st.clientWidth>=st.scrollWidth-8;w.classList.toggle('at-start',pv.disabled);w.classList.toggle('at-end',nx.disabled);};
+  const th=w.querySelector('.strip-track i'),cnt=w.querySelector('.strip-cnt'),shots=[...st.querySelectorAll('.shot')];
+  const upd=()=>{const max=st.scrollWidth-st.clientWidth;pv.disabled=st.scrollLeft<8;nx.disabled=st.scrollLeft>=max-8;w.classList.toggle('at-start',pv.disabled);w.classList.toggle('at-end',nx.disabled);
+    const tw=Math.min(100,st.clientWidth/st.scrollWidth*100);th.style.setProperty('--tw',tw+'%');th.style.setProperty('--tl',(max>0?st.scrollLeft/max:0)*(100-tw)+'%');
+    const l=st.getBoundingClientRect().left;let k=shots.findIndex(b=>b.getBoundingClientRect().right>l+40);if(nx.disabled)k=shots.length-1;cnt.textContent=(k+1)+' / '+shots.length;};
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&st.scrollLeft<8){io.disconnect();setTimeout(()=>{st.style.scrollSnapType='none';st.scrollTo({left:90,behavior:'smooth'});setTimeout(()=>{st.scrollTo({left:0,behavior:'smooth'});setTimeout(()=>st.style.scrollSnapType='',600);},650);},350);}})},{threshold:.6});io.observe(st);}
   pv.onclick=()=>st.scrollBy({left:-step(),behavior:'smooth'});nx.onclick=()=>st.scrollBy({left:step(),behavior:'smooth'});
   st.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
   let down=false,sx=0,sl=0,moved=0;
